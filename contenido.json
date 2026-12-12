@@ -148,6 +148,11 @@
     "boton": "Ver Mesa de Regalos",
     "link": "#"
   },
+  "boletos": {
+    "evento": "DEMO",
+    "titulo": "Pase al baile",
+    "reservado": "Reservado para"
+  },
   "confirmacion": {
     "frase": "Los mejores momentos de la vida <br />merecen ser compartidos",
     "destacado": "¡Gracias por acompañarnos!",
